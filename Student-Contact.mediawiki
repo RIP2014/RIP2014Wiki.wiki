@@ -1,0 +1,20 @@
+{| class="wikitable"
+|-
+! style="width:22.0%;"| First Name
+! style="width:22.0%;"| Last Name
+! style="width:46.0%;"| Email / Phone(not required)
+! style="width:5.0%;"| CS4649/7649
+! style="width:5.0%;"| Major
+|- style="vertical-align:top;"
+|Jane
+|Doe
+|jane.doe@gatech.edu/404-404-4040
+|CS4649
+|CS
+|-
+|John
+|Doe
+|john.doe@gatech.edu/
+|CS7649
+|ECE
+|}
