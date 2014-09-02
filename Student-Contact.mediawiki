@@ -17,4 +17,10 @@
 |john.doe@gatech.edu/
 |CS7649
 |ECE
+|-
+|Nehchal
+|Jindal
+|nehchal@gatech.edu/404-955-0132
+|CS7649
+|CS
 |}
