@@ -5,7 +5,7 @@
 ! style="width:80%;"| Introduce Yourself
 |- style="vertical-align:top;"
 |Jane Doe
-|CS, Undergrad, 3rd year, Good at C++/Jave, Interested in Motion Planning,...
+|CS, Undergrad, 3rd year, Good at C++/Jave, Interested in Motion Planning,Looking for a group for HW#1, ...
 |}
 
 
