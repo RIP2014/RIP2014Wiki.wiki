@@ -53,4 +53,10 @@
 |inderdhir@gatech.edu/
 |CS4649
 |CS
+|-
+|Eric
+|Summins
+|esummins3@gatech.edu
+|CS4649
+|ME
 |}
