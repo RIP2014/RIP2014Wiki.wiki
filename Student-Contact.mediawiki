@@ -58,5 +58,5 @@
 |Razin
 |yrazin@gatech.edu
 |CS7649
-|AE
+|AE (Robo)
 |}
