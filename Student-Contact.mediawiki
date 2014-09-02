@@ -35,4 +35,10 @@
 |Slaud3@gatech.edu/6103904788
 |CS4649
 |CS
+|-
+|Siddharth
+|Choudhary
+|siddharth.choudhary@gatech.edu/
+|CS7649
+|CS
 |}
