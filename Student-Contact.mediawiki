@@ -59,4 +59,10 @@
 |yrazin@gatech.edu
 |CS7649
 |AE (Robo)
+|-
+|Inder
+|Dhir
+|inderdhir@gatech.edu/
+|CS4649
+|CS
 |}
