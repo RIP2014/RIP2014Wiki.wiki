@@ -41,4 +41,10 @@
 |siddharth.choudhary@gatech.edu/
 |CS7649
 |CS
+|-
+|Varun
+|Murali
+|varunm@gatech.edu/
+|CS7649
+|ECE
 |}
