@@ -68,7 +68,7 @@
 |-
 |Ryan
 |Kerwin
-|ryankerwin@gatech.edu / 719-650-7946
+|ryankerwin@gatech.edu 
 |CS7649
 |CS
 |}
