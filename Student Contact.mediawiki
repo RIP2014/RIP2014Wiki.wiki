@@ -65,4 +65,10 @@
 |vreiss3@gatech.edu
 |CS4649
 |CS
+|-
+|Ryan
+|Kerwin
+|ryankerwin@gatech.edu / 719-650-7946
+|CS7649
+|CS
 |}
