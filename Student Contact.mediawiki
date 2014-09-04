@@ -107,4 +107,10 @@
 |kmarino3@gatech.edu
 |CS4649
 |ECE
+|-
+|Ruffin
+|White
+|rjwm3@gatech.edu
+|CS4649
+|ROBO
 |}
