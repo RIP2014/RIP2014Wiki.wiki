@@ -71,4 +71,10 @@
 |ryankerwin@gatech.edu 
 |CS7649
 |CS
+|-
+|Laura
+|Strickland
+|lstrickland12@gatech.edu
+|CS7649
+|ROBO
 |}
