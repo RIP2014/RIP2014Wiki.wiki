@@ -18,6 +18,12 @@
 |CS7649
 |ECE
 |-
+|Bharadwaj 
+|Tanikella
+|btanikella3@gatech.edu
+|CS 4649
+|CS
+|-
 |Claire
 |Bergman
 |cbergman6@gatech.edu
