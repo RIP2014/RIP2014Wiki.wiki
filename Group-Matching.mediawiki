@@ -9,6 +9,9 @@
 |-
 |Kenneth Marino
 |ECE, Undergrad, 5th year. Lots of experience in C++, Done Research in Machine Learning and Computer Vision, Interested in Reinforcement Learning. Looking for a group for Homeworks, Project.
+|-
+|Bharadwaj Tanikella
+|CS, Undergrad, 5th year. I have a lot of experience in Python, Java, Worked at multiple companies as a full stack developer, really interested in AI research pertaining to Learning and Reasoning. I am looking for a group to work for the Home-Works and the Final Project.
 |}
 
 
