@@ -36,6 +36,12 @@
 |CS4649
 |ECE
 |-
+|Jose
+|Hernandez
+|jmha3@gatech.edu/4045748027
+|CS4649
+|CEE
+|-
 |Siddharth
 |Choudhary
 |siddharth.choudhary@gatech.edu/
