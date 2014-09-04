@@ -113,4 +113,10 @@
 |rjwm3@gatech.edu
 |CS4649
 |ROBO
+|-
+|Trevor
+|May
+|tmay6@gatech.edu
+|CS4649
+|CS
 |}
