@@ -83,4 +83,10 @@
 |lstrickland12@gatech.edu
 |CS7649
 |ROBO
+|-
+|Kenneth
+|Marino
+|kmarino3@gatech.edu
+|CS4649
+|ECE
 |}
