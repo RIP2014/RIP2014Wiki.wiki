@@ -30,6 +30,12 @@
 |CS4649
 |CS
 |-
+|Pujun
+|Bhatnagar
+|pbhatnagar3@gatech.edu/6677024576
+|CS4649
+|ECE
+|-
 |Siddharth
 |Choudhary
 |siddharth.choudhary@gatech.edu/
