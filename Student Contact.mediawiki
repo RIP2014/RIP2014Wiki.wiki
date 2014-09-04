@@ -18,6 +18,12 @@
 |CS7649
 |ECE
 |-
+|Claire
+|Bergman
+|cbergman6@gatech.edu
+|CS7649
+|CS
+|-
 |Sagar
 |Laud
 |Slaud3@gatech.edu/6103904788
