@@ -6,7 +6,7 @@
 |- style="vertical-align:top;"
 |Jane Doe
 |CS, Undergrad, 3rd year, Good at C++/Jave, Interested in Motion Planning,Looking for a group for HW#1, ...
-}-
+|-
 |Kenneth Marino
 |ECE, Undergrad, 5th year. Lots of experience in C++, Done Research in Machine Learning and Computer Vision, Interested in Reinforcement Learning. Looking for a group for Homeworks, Project.
 |}
