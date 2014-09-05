@@ -139,4 +139,11 @@
 |tmay6@gatech.edu
 |CS4649
 |CS
+|-
+|18
+|Richard
+|Stauffer
+|rstauffer3@gatech.edu
+|CS4649
+|CS
 |}
