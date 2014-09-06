@@ -1,11 +1,11 @@
 {| class="wikitable"
 |-
 ! style="width:3.0%;"| No
-! style="width:22.0%;"| First Name
-! style="width:22.0%;"| Last Name
-! style="width:43.0%;"| Email / Phone(not required)
-! style="width:5.0%;"| CS4649/7649
-! style="width:5.0%;"| Major
+! style="width:21.0%;"| First Name
+! style="width:21.0%;"| Last Name
+! style="width:44.0%;"| Email / Phone(not required)
+! style="width:3.0%;"| CS4649/7649
+! style="width:3.0%;"| Major
 |- style="vertical-align:top;"
 |1
 |Nehchal
