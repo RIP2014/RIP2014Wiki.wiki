@@ -25,7 +25,7 @@
 |Bharadwaj 
 |Tanikella
 |btanikella3@gatech.edu
-|CS 4649
+|CS4649
 |CS
 |-
 |4
