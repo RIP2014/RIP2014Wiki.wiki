@@ -140,7 +140,7 @@
 |CS4649
 |CS
 |-
-|18
+|20
 |Richard
 |Stauffer
 |rstauffer3@gatech.edu
