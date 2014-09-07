@@ -146,4 +146,11 @@
 |rstauffer3@gatech.edu
 |CS4649
 |CS
+|-
+|21
+|Zachary
+|Suffern
+|zsuffern0614@gatech.edu
+|CS4649
+|CS
 |}
