@@ -12,6 +12,9 @@
 |-
 |Bharadwaj Tanikella
 |CS, Undergrad, 5th year. I have a lot of experience in Python, Java, Worked at multiple companies as a full stack developer, really interested in AI research pertaining to Learning and Reasoning. I am looking for a group to work for the Home-Works and the Final Project.
+|-
+|Zachary Suffern
+|CS, Undergrad, 4th year. Experienced with Java, Python, C, and C++. I work on decentralized AI as an undergrad researcher and have taken classes in Machine Learning and different forms of graph theory among the usual CS courses. Looking for a group for the HW's and final project. My email is Zsuffern0614@gatech.edu
 |}
 
 
