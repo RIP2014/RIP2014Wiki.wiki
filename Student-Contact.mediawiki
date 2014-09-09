@@ -154,3 +154,11 @@
 |CS4649
 |CS
 |}
+|-
+|22
+|Max
+|Froedge
+|mfroedge3@gatech.edu
+|CS4649
+|CS
+|}
