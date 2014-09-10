@@ -21,6 +21,9 @@
 |-
 |Henry Hu
 |CS, Master 1st year, Background in ME+ECE. I worked for 1.5 years writing embedded software before coming back to school. Proficient in C, with fundamental knowledge in AI/ML/Computer Vision. Looking for a group for the HW's and final project. My email is henryhu@gatech.edu
+|-
+|Mark McCurry
+|EE, PhD, normally using C/C++, otherwise julia/matlab/ruby/common lisp. Work in DSP applied to EEG/audio data. Finds ML/AI/graph theory fun. looking for groups, etc. email alias 'mmccurry'
 |}
 
 
@@ -31,7 +34,7 @@
 ! style="width:70.0%;"| Group Member
 |- style="vertical-align:top;"
 |Team #1
-|John Doe, Jane Doe
+|Mark McCurry
 |}
 
 == Groups for HW#2 ==
