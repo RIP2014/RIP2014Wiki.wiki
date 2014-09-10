@@ -160,4 +160,11 @@
 |mfroedge3@gatech.edu
 |CS4649
 |CS
+|-
+|23
+|Henry
+|Hu
+|henryhu@gatech.edu
+|CS7649
+|CS
 |}
