@@ -48,6 +48,7 @@ inderdhir@gatech.edu
 |- style="vertical-align:top;"
 |Team #1
 |Mark McCurry
+|-
 |Team #2
 |Kenny Marino, Claire Bergman
 |}
