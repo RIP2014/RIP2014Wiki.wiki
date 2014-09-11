@@ -43,6 +43,9 @@ inderdhir@gatech.edu
 |-
 |Max Froedge
 |CS, Undergraduate 4th year. Experienced with Java, some skill with Python. Have yet to focus too hard on one area of AI so I'd be up for most things. Looking for a group for Homeworks and Final Project. mfroedge3@gatech.edu
+|-
+|Sagar Laud
+|CS Undergraduate 4th year.  I worked with Liberty Mutual last year primarily using Java.  I worked this past summer with IBM and again used some Java as well as some Python.  I have also done some AI work in my free time and have used it in some Hackathons (and won some prizes with it as well).  I am looking for a group for the homeworks and the final project.  slaud3@gatech.edu
 |}
 
 
