@@ -34,7 +34,9 @@
 |Inder Dhir
 |CS Undergraduate 4th year. I co-op'd with Oracle where I did Ruby on Rails. I can do C/C++, Java, Python, Ruby, JavaScript, web-dev(except PHP). But most importantly, I believe in getting stuff done. Looking for groups(s) for homeworks and final. 
 inderdhir@gatech.edu
-|}
+|-
+|Claire Bergman
+|CS, Masters 1st year. Experienced with Python, java, C/C++. Worked on computer vision and planning systems for ground vehicles. Looking for group for homeworks and final. cbergman6@gatech.edu}
 
 
 == Groups for HW#1 ==
