@@ -51,6 +51,9 @@ inderdhir@gatech.edu
 |-
 |Team #2
 |Kenny Marino, Claire Bergman
+|-
+|Team #3
+|Varun Murali, Sidhartha Sinha, Ruffin White
 |}
 
 == Groups for HW#2 ==
