@@ -24,6 +24,9 @@
 |-
 |Mark McCurry
 |EE, PhD, normally using C/C++, otherwise julia/matlab/ruby/common lisp. Work in DSP applied to EEG/audio data. Finds ML/AI/graph theory fun. looking for groups, etc. email alias 'mmccurry'
+|-
+|Valerie Reiss
+|CS Undergraduate 5th year. Lots of work with Python, Java. Software development co-op. Dabbled a bit in C a while back. I have a pretty broad interest in AI so I'd be up for anything. Looking for group(s) for homeworks and final. vreiss3@gatech.edu.
 |}
 
 
