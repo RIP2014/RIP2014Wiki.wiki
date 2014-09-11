@@ -31,7 +31,7 @@
 |Trevor May
 |CS Undergraduate 4th year. Experienced with Python and Java. Basic work in C and Ruby. Just finished software development co-op with focus on [http://theagileadmin.com/what-is-devops/ DevOps]. Not too much work in AI so still flexible and broad in interest. Looking for groups(s) for homeworks and final. tmay6@gatech.edu
 |-
-Inder Dhir
+|Inder Dhir
 |CS Undergraduate 4th year. I co-op'd with Oracle where I did Ruby on Rails. I can do C/C++, Java, Python, Ruby, JavaScript, web-dev(except PHP). But most importantly, I believe in getting stuff done. Looking for groups(s) for homeworks and final. 
 inderdhir@gatech.edu
 |}
