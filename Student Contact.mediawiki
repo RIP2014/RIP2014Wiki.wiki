@@ -130,7 +130,7 @@
 |Ruffin
 |White
 |rjwm3@gatech.edu
-|CS4649
+|CS7649
 |ROBO
 |-
 |19
