@@ -173,4 +173,5 @@
 |Tondehal
 |vtondehal3@gatech.edu
 |CS4649
-|CS}
+|CS
+|}
