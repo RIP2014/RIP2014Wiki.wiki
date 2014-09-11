@@ -36,7 +36,8 @@
 inderdhir@gatech.edu
 |-
 |Claire Bergman
-|CS, Masters 1st year. Experienced with Python, java, C/C++. Worked on computer vision and planning systems for ground vehicles. Looking for group for homeworks and final. cbergman6@gatech.edu}
+|CS, Masters 1st year. Experienced with Python, java, C/C++. Worked on computer vision and path planning systems for ground vehicles. Looking for group for homeworks and final. cbergman6@gatech.edu
+|}
 
 
 == Groups for HW#1 ==
