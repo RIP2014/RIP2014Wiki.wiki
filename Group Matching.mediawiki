@@ -9,6 +9,7 @@
 |-
 |Pujun Bhatnagar
 |ECE, Undergrad, 4th year. Have a lot of experience with Java. Am doing research in Intelligent Tutoring System with Dr. James McClellan and have worked as a full stack developer at Pandora over the last summer. 
+|-
 |Kenneth Marino
 |ECE, Undergrad, 5th year. Lots of experience in C++, Done Research in Machine Learning and Computer Vision, Interested in Reinforcement Learning. Looking for a group for Homeworks, Project.
 |-
