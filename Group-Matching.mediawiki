@@ -40,6 +40,9 @@ inderdhir@gatech.edu
 |-
 |Claire Bergman
 |CS, Masters 1st year. Experienced with Python, java, C/C++. Worked on computer vision and path planning systems for ground vehicles. Looking for group for homeworks and final. cbergman6@gatech.edu
+|-
+|Max Froedge
+|CS, Undergraduate 4th year. Experienced with Java, some skill with Python. Have yet to focus too hard on one area of AI so I'd be up for most things. Looking for a group for Homeworks and Final Project. mfroedge3@gatech.edu
 |}
 
 
