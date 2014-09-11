@@ -27,6 +27,9 @@
 |-
 |Valerie Reiss
 |CS Undergraduate 5th year. Lots of work with Python, Java. Software development co-op. Dabbled a bit in C a while back. I have a pretty broad interest in AI so I'd be up for anything. Looking for group(s) for homeworks and final. vreiss3@gatech.edu.
+|-
+|Trevor May
+|CS Undergraduate 4th year. Experienced with Python and Java. Basic work in C and Ruby. Just finished software development co-op with focus on [http://theagileadmin.com/what-is-devops/ DevOps]. Not too much work in AI so still flexible and broad in interest. Looking for groups(s) for homeworks and final. tmay6@gatech.edu
 |}
 
 
