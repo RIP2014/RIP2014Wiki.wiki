@@ -47,8 +47,8 @@ inderdhir@gatech.edu
 |Sagar Laud
 |CS Undergraduate 4th year.  I worked with Liberty Mutual last year primarily using Java.  I worked this past summer with IBM and again used some Java as well as some Python.  I have also done some AI work in my free time and have used it in some Hackathons (and won some prizes with it as well).  I am looking for a group for the homeworks and the final project.  slaud3@gatech.edu
 |-
-|Sagar Laud
-|CS Undergraduate 3rd year. Lots of experience with Java, Python, and C++. Interested in motion planning. Looking for a group for homeworks and the final project. jliu348@gatech.edu
+|James Liu
+|CS Undergraduate 3rd year. Lots of experience with Java, Python, and C++. Been doing research in processor design, but more interested in AI research, particularly motion planning and SLAM. Looking for a group for homeworks and the final project. jliu348@gatech.edu
 |}
 
 
