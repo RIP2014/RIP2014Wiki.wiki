@@ -66,6 +66,9 @@ inderdhir@gatech.edu
 |-
 |Team #3
 |Varun Murali, Sidhartha Sinha, Ruffin White, Yosef Razin
+|-
+|Team #4
+|Richard Stauffer, James Liu
 |}
 
 == Groups for HW#2 ==
