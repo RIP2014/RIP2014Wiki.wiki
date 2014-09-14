@@ -69,6 +69,9 @@ inderdhir@gatech.edu
 |-
 |Team #4
 |Richard Stauffer, James Liu, Inder Dhir, Ajmal Kunnummal, Sagar Laud
+|-
+|Team #5
+|Trevor May, Valerie Reiss
 |}
 
 == Groups for HW#2 ==
