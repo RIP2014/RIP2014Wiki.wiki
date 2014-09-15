@@ -49,6 +49,9 @@ inderdhir@gatech.edu
 |-
 |James Liu
 |CS Undergraduate 3rd year. Lots of experience with Java, Python, and C++. Been doing research in processor design, but more interested in AI research, particularly motion planning and SLAM. Looking for a group for homeworks and the final project. jliu348@gatech.edu
+|-
+|Ryan Kerwin
+|CS PhD student going into my third year. I've coded in Python, Java, C/C++, Matlab, and maybe a few others. I'm a GRA in the BrainLab, where we do work with BCIs (brain-computer interfaces). Open for homework/project groups. ryankerwin@gatech.edu
 |}
 
 
