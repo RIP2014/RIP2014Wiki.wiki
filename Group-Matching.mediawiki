@@ -55,6 +55,9 @@ inderdhir@gatech.edu
 |-
 |Vivek Agrawal
 |CS graduate student 1st year.  I worked with mostly on Mainframes and Databases, some Octave/R. Trying to pick up Python as well as some C for class projects. I am looking for a group for the home-works and the final project. vagrawal39@gatech.edu
+|-
+|Andrew Price
+|Robotics PhD (ECE) 3rd year. I spent a year working on the DRC/Hubo project, and mostly work in C++ with ROS. I have access to a couple of industrial robot arms if we want to implement the final project on a real robot. Like most of us, I'm looking for hw and project groups. arprice@gatech.edu
 |}
 
 
