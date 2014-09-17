@@ -52,6 +52,9 @@ inderdhir@gatech.edu
 |-
 |Ryan Kerwin
 |CS PhD student going into my third year. I've coded in Python, Java, C/C++, Matlab, and maybe a few others. I'm a GRA in the BrainLab, where we do work with BCIs (brain-computer interfaces). Open for homework/project groups. ryankerwin@gatech.edu
+|-
+|Vivek Agrawal
+|CS graduate student 1st year.  I worked with mostly on Mainframes and Databases, some Octave/R. Trying to pick up Python as well as some C for class projects. I am looking for a group for the home-works and the final project. vagrawal39@gatech.edu
 |}
 
 
@@ -68,7 +71,7 @@ inderdhir@gatech.edu
 |Kenny Marino, Claire Bergman, Pujun Bhatnagar, Bharadwaj Tanikella
 |-
 |Team #3
-|Varun Murali, Sidhartha Sinha, Ruffin White, Yosef Razin
+|Varun Murali, Sidhartha Sinha, Ruffin White, Yosef Razin, Vivek Agrawal
 |-
 |Team #4
 |Richard Stauffer, James Liu, Inder Dhir, Ajmal Kunnummal, Sagar Laud
