@@ -188,4 +188,11 @@
 |vagrawal39@gatech.edu
 |CS7649
 |CS
+|-
+|27
+|Andrew
+|Price
+|arprice@gatech.edu
+|CS7649
+|ROBO
 |}
