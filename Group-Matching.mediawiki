@@ -58,6 +58,9 @@ inderdhir@gatech.edu
 |-
 |Andrew Price
 |Robotics PhD (ECE) 3rd year. I spent a year working on the DRC/Hubo project, and mostly work in C++ with ROS. I have access to a couple of industrial robot arms if we want to implement the final project on a real robot. Like most of us, I'm looking for hw and project groups. arprice@gatech.edu
+|-
+|Eric Summins
+|ME Undergrad, 4th year, Minor in CS. Work with Java, Matlab, some basic python and C. I am looking for groups for both homeworks and the final project. My ME degree is useful in construction and constraint determination. General system dynamics is also useful for reducing load on the CPU. esummins3@gatech.edu
 |}
 
 
