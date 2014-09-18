@@ -71,7 +71,7 @@ inderdhir@gatech.edu
 ! style="width:70.0%;"| Group Member
 |- style="vertical-align:top;"
 |Team #1
-|Mark McCurry, Vivek Agrawal
+|Mark McCurry, Vivek Agrawal, Henry Hu, Ryan Kerwin
 |-
 |Team #2
 |Kenny Marino, Claire Bergman, Pujun Bhatnagar, Bharadwaj Tanikella
