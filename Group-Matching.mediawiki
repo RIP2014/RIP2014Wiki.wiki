@@ -61,6 +61,9 @@ inderdhir@gatech.edu
 |-
 |Eric Summins
 |ME Undergrad, 4th year, Minor in CS. Work with Java, Matlab, some basic python and C. I am looking for groups for both homeworks and the final project. My ME degree is useful in construction and constraint determination. General system dynamics is also useful for reducing load on the CPU. esummins3@gatech.edu
+|-
+|Nehchal Jindal
+|CS Masters, 1st year. Pretty good at Python and C. I have been worked for one year on development of robotic arm. In general interested in AI and machine learning.
 |}
 
 
@@ -71,7 +74,7 @@ inderdhir@gatech.edu
 ! style="width:70.0%;"| Group Member
 |- style="vertical-align:top;"
 |Team #1
-|Mark McCurry, Vivek Agrawal, Henry Hu, Ryan Kerwin
+|Mark McCurry, Vivek Agrawal, Henry Hu, Ryan Kerwin, Nehchal Jindal
 |-
 |Team #2
 |Kenny Marino, Claire Bergman, Pujun Bhatnagar, Bharadwaj Tanikella
