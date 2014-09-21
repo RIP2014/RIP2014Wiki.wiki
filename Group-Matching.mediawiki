@@ -64,6 +64,7 @@ inderdhir@gatech.edu
 |-
 |Nehchal Jindal
 |CS Masters, 1st year. Pretty good at Python and C. I have been worked for one year on development of robotic arm. In general interested in AI and machine learning.
+|-
 |Abhishek Tondehal
 |CS junior undergrad. I know Java, Python and a bit of C. Taking a lot of intelligence classes including Machine Learning and AI. Looking for a group for homeworks and final project. vtondehal3@gatech.edu
 |}
