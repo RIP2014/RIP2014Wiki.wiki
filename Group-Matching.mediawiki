@@ -90,6 +90,9 @@ inderdhir@gatech.edu
 |-
 |Team #5
 |Trevor May, Valerie Reiss, Zachary Suffern, Abhishek Tondehal
+|-
+|Team #6
+|Tesca Fitzgerald, Andrew Price, Laura Strickland, Zhefan Ye
 |}
 
 == Groups for HW#2 ==
