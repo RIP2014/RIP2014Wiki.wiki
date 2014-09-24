@@ -195,4 +195,12 @@
 |arprice@gatech.edu
 |CS7649
 |ROBO
-|}
+|-
+|28
+|Usama
+|Sikandar
+|usama@gatech.edu
+|CS7649
+|ECE
+|
+}
