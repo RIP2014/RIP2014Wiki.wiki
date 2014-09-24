@@ -67,8 +67,10 @@ inderdhir@gatech.edu
 |-
 |Abhishek Tondehal
 |CS junior undergrad. I know Java, Python and a bit of C. Taking a lot of intelligence classes including Machine Learning and AI. Looking for a group for homeworks and final project. vtondehal3@gatech.edu
+|-
+|Usama Bin Sikandar
+|ECE 1st year Master's. I can work in C/C++ and Python. Previously, I have done research in modeling six-DoF biomechanics and path-plan of a dolphin's locomotion and surface-and-dive behavior. My Master's thesis would be relevant to path-planning of a bio-mechanical system. For assignments and project, currently we are a group of two. One or two more people are welcome to join us.  
 |}
-
 
 == Groups for HW#1 ==
 {| class="wikitable"
@@ -93,6 +95,9 @@ inderdhir@gatech.edu
 |-
 |Team #6
 |Tesca Fitzgerald, Andrew Price, Laura Strickland, Zhefan Ye
+|-
+|Team #7
+|Usama Bin Sikandar, Asif Rana
 |}
 
 == Groups for HW#2 ==
