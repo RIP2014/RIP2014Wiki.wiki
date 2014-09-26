@@ -73,12 +73,12 @@ inderdhir@gatech.edu
 |}
 
 == Groups for HW#1 ==
-{| class="wikitable" cellpadding="1" cellspacing="0"
+{| class="wikitable" 
 |-
 ! style="width:45.0%;"| Group Name
 ! style="width:55.0%;"| Group Member
 |- style="vertical-align:top;"
-|Team #1(5)
+|border="1" cellpadding="5" cellspacing="0" Team #1(5)
 |Mark McCurry, Vivek Agrawal, Henry Hu, Ryan Kerwin, Nehchal Jindal
 |-
 |Team #2(4)
