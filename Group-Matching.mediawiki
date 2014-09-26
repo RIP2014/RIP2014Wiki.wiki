@@ -1,8 +1,8 @@
 == Know Each Other ==
 {| class="wikitable"
 |-
-! style="width:20%;"| Name
-! style="width:80%;"| Introduce Yourself
+! style="width:35%;"| Name
+! style="width:65%;"| Introduce Yourself
 |- style="vertical-align:top;"
 |Jane Doe
 |CS, Undergrad, 3rd year, Good at C++/Jave, Interested in Motion Planning,Looking for a group for HW#1, ...
