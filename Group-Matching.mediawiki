@@ -73,7 +73,7 @@ inderdhir@gatech.edu
 |}
 
 == Groups for HW#1 ==
-{| class="wikitable" cellpadding="5" cellspacing="0"
+{| class="wikitable" cellpadding="1" cellspacing="0"
 |-
 ! style="width:40.0%;"| Group Name
 ! style="width:60.0%;"| Group Member
