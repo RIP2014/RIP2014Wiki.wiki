@@ -81,22 +81,22 @@ inderdhir@gatech.edu
 |Team #1(5)
 |Mark McCurry, Vivek Agrawal, Henry Hu, Ryan Kerwin, Nehchal Jindal
 |-
-|Team #2(4)
+|Team#2(4)
 |Kenny Marino, Claire Bergman, Pujun Bhatnagar, Bharadwaj Tanikella
 |-
-|Team #3(4)
+|Team#3(4)
 |Varun Murali, Sidhartha Choudhary, Ruffin White, Yosef Razin
 |-
-|Team #4(5)
+|Team#4(5)
 |Richard Stauffer, James Liu, Inder Dhir, Ajmal Kunnummal, Sagar Laud
 |-
-|Team #5(4)
+|Team#5(4)
 |Trevor May, Valerie Reiss, Zachary Suffern, Abhishek Tondehal
 |-
-|Team #6(4)
+|Team#6(4)
 |Tesca Fitzgerald, Andrew Price, Laura Strickland, Zhefan Ye
 |-
-|Team #7(3)
+|Team#7(3)
 |Usama Bin Sikandar, Asif Rana, Max Froedge
 |}
 
