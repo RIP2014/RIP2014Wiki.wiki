@@ -100,6 +100,20 @@ inderdhir@gatech.edu
 |Usama Bin Sikandar, Asif Rana, Max Froedge
 |}
 
+{| class="wikitable"
+|- style="vertical-align:top;"
+| style="height:100px; width:100px; text-align:left;" | A
+| style="height:100px; width:100px; text-align:center;" | B
+| style="height:100px; width:100px; text-align:right;" | C
+|- style="vertical-align:middle;"
+| style="height:100px; width:100px; text-align:left;" | D
+| style="height:100px; width:100px; text-align:center;" | E
+| style="height:100px; width:100px; text-align:right;" | F
+|- style="vertical-align:bottom;"
+| style="height:100px; width:100px; text-align:left;" | G
+| style="height:100px; width:100px; text-align:center;" | H
+| style="height:100px; width:100px; text-align:right;" | I
+|}
 == Groups for HW#2 ==
 {| class="wikitable"
 |-
