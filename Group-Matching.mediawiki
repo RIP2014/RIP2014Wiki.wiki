@@ -76,7 +76,7 @@ inderdhir@gatech.edu
 {| class="wikitable" 
 |-
 ! style="width:40.0%;"| Group Name
-! style="width:60.0%;"| Group Member
+! style="width:60.0%;"| Group Member (max 5 students)
 |- style="vertical-align:top;" 
 |Team#1(5)
 |Mark McCurry, Vivek Agrawal, Henry Hu, Ryan Kerwin, Nehchal Jindal
