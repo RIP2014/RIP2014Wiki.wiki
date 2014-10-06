@@ -78,8 +78,8 @@ inderdhir@gatech.edu
 |Team#1(5)
 |Mark McCurry, Vivek Agrawal, Henry Hu, Ryan Kerwin, Nehchal Jindal
 |-
-|Team#2(4)
-|Kenny Marino, Claire Bergman, Pujun Bhatnagar, Bharadwaj Tanikella
+|Team#2(5)
+|Kenny Marino, Claire Bergman, Pujun Bhatnagar, Bharadwaj Tanikella, Jose Hernandez
 |-
 |Team#3(4)
 |Varun Murali, Sidhartha Choudhary, Ruffin White, Yosef Razin
