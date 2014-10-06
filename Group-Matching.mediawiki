@@ -4,9 +4,6 @@
 ! style="width:35%;"| Name
 ! style="width:65%;"| Introduce Yourself
 |- style="vertical-align:top;"
-|Jane Doe
-|CS, Undergrad, 3rd year, Good at C++/Jave, Interested in Motion Planning,Looking for a group for HW#1, ...
-|-
 |Pujun Bhatnagar
 |ECE, Undergrad, 4th year. Have a lot of experience with Java. Am doing research in Intelligent Tutoring System with Dr. James McClellan and have worked as a full stack developer at Pandora over the last summer. 
 |-
