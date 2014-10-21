@@ -26,5 +26,8 @@ Laura Strickland
 Zhefan Ye
 |"Collision-Aware Assembly Planning"
 | Given a partially-ordered set of building instructions, we would like to generate a collision-free assembly sequence to construct a user design out of commercially available modular construction elements (LEGOs). Possible tools include [[LDraw|http://www.ldraw.org/]], [[FCL|https://github.com/flexible-collision-library/fcl]], and [[OMPL|http://ompl.kavrakilab.org/]].
-|
+|-
+| Varun Murali, Sidhartha Choudhary, Ruffin White, Yosef Razin
+| "Active SLAM under Sensor Failures"
+| Current capabilities of the [[OmniMapper|https://github.com/CognitiveRobotics/omnimapper]] project, a multimodal mapping framework, have mainly been developed under a passive SLAM approch, simply proviging an mapping input to  other navigation algorithms for automious mobile robots. What we would like to develope is an active SLAM plugin for OmniMapper that could provide a path policies to help keep uncertainty with in the mapping framework in check. Such policies would encourage even exploration coverage, rendezvous points it improve chances of loop closure, as well as adaptive failsafes when encountering sensor failure due to noise or disrupted communication.  
 |}
