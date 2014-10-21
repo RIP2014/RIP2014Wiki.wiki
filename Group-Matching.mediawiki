@@ -117,4 +117,8 @@ inderdhir@gatech.edu
 |Team #1
 |John Doe, Jane Doe
 | John Junior, Jane Junior
+|-
+|Team #3
+|Varun Murali, Sidhartha Choudhary, Ruffin White, Yosef Razin
+|John Junior, Jane Junior
 |}
