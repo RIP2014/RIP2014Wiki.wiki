@@ -9,11 +9,6 @@
 ! style="width:60%;"| Description/Abstract
 ! style="width:5%;"| Instructor's Approval
 |- style="vertical-align:top;"
-|Jane Doe, John Doe
-|"Make a robot that can design (and build) a rube goldberg machine"
-|If you have ever designed and/or built a Rube Golderberg machine, you would know how challenging it can be for many different reasons. The primary focus of this project is to appreciate and resolve the underlying planning problem. An example can be moving a ball from one end of the "scene" to another, using a set of tools, such as blocks, springs, strings, balloons, dominoes, etc. We will work in the simulation environment, probably for the length of the semester. However, we definitely want to extend this work to the real world (it would be so cool!) after the class. So, we hope this will become a long-term project. Also, if possible, we would like to perform learning, as much as possible. As we finalize our group, we can start discussing any ideas you come up with and formulate the problem together.
-|Not Yet
-
 |-
 | Mark McCurry
 |"Hierarchical Graph Segmentation For Fast Pathfinding in Mutable Grid Based Graphs"
