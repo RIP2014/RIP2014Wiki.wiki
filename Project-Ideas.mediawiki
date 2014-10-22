@@ -29,4 +29,12 @@ Zhefan Ye
 | Nehchal Jindal
 |Planning for simultaneous arrival of multiple UAVs
 |Quite often, UAVs in multiple agent missions need to arrive at respective targets simultaneously. Given the initial start and target positions of multiple UAVs in terrain with threats, aim is to plan the trajectories of UAVs such that they reach the goal simultaneously with minimum threat, under constraints such as flyable paths, velocity limits, etc. (Contact: nehchal@gatech.edu)
+|-
+| Henry Hu, Asif Rana, Claire Bergman, Usama Bin Sikandar
+|Planning in close proximity with humans and other dynamic obstacles
+|
 |}
+
+
+
+}
