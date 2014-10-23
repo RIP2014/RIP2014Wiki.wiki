@@ -10,30 +10,30 @@
 ! style="width:5%;"| Instructor's Approval
 |- style="vertical-align:top;"
 |-
-| Mark McCurry
+| Mark McCurry (1)
 |"Hierarchical Graph Segmentation For Fast Pathfinding in Mutable Grid Based Graphs"
 | [[dwarf]]
 |Tentative
 |-
-| Tesca Fitzgerald
-Andrew Price
-Laura Strickland
-Zhefan Ye
+| Tesca Fitzgerald,
+Andrew Price,
+Laura Strickland,
+Zhefan Ye (4)
 |"Collision-Aware Assembly Planning"
 | Given a partially-ordered set of building instructions, we would like to generate a collision-free assembly sequence to construct a user design out of commercially available modular construction elements (LEGOs). Possible tools include [[LDraw|http://www.ldraw.org/]], [[FCL|https://github.com/flexible-collision-library/fcl]], and [[OMPL|http://ompl.kavrakilab.org/]].
 |-
-| Varun Murali, Sidhartha Choudhary, Ruffin White, Yosef Razin
+| Varun Murali, Sidhartha Choudhary, Ruffin White, Yosef Razin (4)
 | "Active SLAM under Sensor Failures"
 | Current capabilities of the [[OmniMapper|https://github.com/CognitiveRobotics/omnimapper]] project, a multimodal mapping framework, have mainly been developed under a passive SLAM approach, simply providing an mapping input to  other navigation algorithms for autonimous mobile robots. What we would like to develope is an active SLAM plugin for OmniMapper that could provide path policies that keep in check uncertainty within the mapping framework. Such policies would encourage even exploration coverage, rendezvous points that improve chances of loop closure, and adaptive fail-safes when encountering sensor failure due to noise or disrupted communication.  
 |-
-| Nehchal Jindal
+| Nehchal Jindal (1)
 |Planning for simultaneous arrival of multiple UAVs
 |Quite often, UAVs in multiple agent missions need to arrive at respective targets simultaneously. Given the initial start and target positions of multiple UAVs in terrain with threats, aim is to plan the trajectories of UAVs such that they reach the goal simultaneously with minimum threat, under constraints such as flyable paths, velocity limits, etc. (Contact: nehchal@gatech.edu)
 |-
-| Henry Hu, Asif Rana, Claire Bergman, Usama Bin Sikandar
+| Henry Hu, Asif Rana, Claire Bergman, Usama Bin Sikandar (4)
 |Planning in close proximity with humans and other dynamic obstacles
 |-
-| Vivek Agrawal
+| Vivek Agrawal(1)
 | Human Aware Robot Planning Application in Sports
 | Explore the application of Human Aware Robot Planning in two-player sport scenario such as table tennis where a Robot competes against a Human (Contact: vagrawal39@gatech.edu)
 | Tentative
