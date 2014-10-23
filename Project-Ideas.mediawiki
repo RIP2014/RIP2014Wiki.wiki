@@ -41,10 +41,7 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 | Vivek Agrawal(1)
 | Human Aware Robot Planning Application in Sports
 | Explore the application of Human Aware Robot Planning in two-player sport scenario such as table tennis where a Robot competes against a Human (Contact: vagrawal39@gatech.edu)
-- Build human aware planning in the two-player sports scenario where the robot actively learns from its interaction with the human player
-- I propose we build a time series POMDP model of the human-robot interaction to improve the robot's understanding of the preferences, weaknesses and strengths of its opponent to increase its chance of winning
-- The robot will be programmable to operate in 3 modes: Championship (match scenario), Coaching (assessing human student's weaknesses and teaching them by demonstration) and Learning (from human players)
-- Future research in this area can include parsing of past championship video data from different levels to train the robot in human specific movements and preferences for shot making.
+-> Build human aware planning in the two-player sports scenario where the robot actively learns from its interaction with the human player using POMDP model. The robot will be programmable to operate in 3 modes: Championship (against human players), Coaching (for human players) and Training (from human players)
 | Tentative
 |
 |}
