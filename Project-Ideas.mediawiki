@@ -38,7 +38,7 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 |We have a robotic arm on rail project for BMW Plant, where the robot would work in conjunction with the human to accomplish assembly tasks. Currently, if the human is in the robot's planned trajectory, or close enough, the robot would stop and wait for human to "get out of the way". We would like to improve the planning, so that the robot does not need to stop, which in turn, would decrease the assembly time at the station.
 |Tentative
 |-
-| Vivek Agrawal(1)
+| Vivek Agrawal, Ryan Kerwin (2)
 | Human Aware Robot Planning Application in Sports
 | Explore the application of Human Aware Robot Planning in two-player sport scenario such as table tennis where a Robot competes against a Human (Contact: vagrawal39@gatech.edu)
 -> Build human aware planning in the two-player sports scenario where the robot actively learns from its interaction with the human player using POMDP model. The robot will be programmable to operate in 3 modes: Championship (against human players), Coaching (for human players) and Training (from human players)
