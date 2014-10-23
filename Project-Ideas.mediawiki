@@ -18,7 +18,7 @@
 | Tesca Fitzgerald,
 Andrew Price,
 Laura Strickland,
-Zhefan Y, (Shelly Bagchi - Audit) (4)
+Zhefan Ye, (Shelly Bagchi - Audit) (4)
 |"Collision-Aware Assembly Planning"
 | Given a partially-ordered set of building instructions, we would like to generate a collision-free assembly sequence to construct a user design out of commercially available modular construction elements (LEGOs). Possible tools include [[LDraw|http://www.ldraw.org/]], [[FCL|https://github.com/flexible-collision-library/fcl]], and [[OMPL|http://ompl.kavrakilab.org/]].
 |Tentative
