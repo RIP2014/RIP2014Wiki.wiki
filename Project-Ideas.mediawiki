@@ -7,7 +7,7 @@
 ! style="width:10%;"| Member Names
 ! style="width:25%;"| Project Idea
 ! style="width:60%;"| Description/Abstract
-! style="width:5%;"| Instructor's Approval
+! style="width:5%;"| Reviewers
 |- style="vertical-align:top;"
 |-
 | Mark McCurry (1)
@@ -21,7 +21,7 @@ Laura Strickland,
 Zhefan Ye, (Shelly Bagchi - Audit) (4)
 |"Collision-Aware Assembly Planning"
 | Given a partially-ordered set of building instructions, we would like to generate a collision-free assembly sequence to construct a user design out of commercially available modular construction elements (LEGOs). Our input will be a typical set of LEGO building instructions, with high-level subassembly goals and bills of materials specified. We will convert this into a collision-free assembly sequence that passes through the instruction "waypoint" states. The assembly sequence must be collision-free in the sense that the robot end-effector and the current construction element must not collide with construction elements that have already been placed. This introduces dependencies in the order of component insertion and places constraints on the possible grasps allowed. The project will be implemented in simulation and possibly the real world using a fixed, single-arm manipulator. Possible tools include [[LDraw|http://www.ldraw.org/]], [[FCL|https://github.com/flexible-collision-library/fcl]], and [[OMPL|http://ompl.kavrakilab.org/]].
-|Tentative
+|Approved
 |-
 | Varun Murali, Siddharth Choudhary, Ruffin White, Yosef Razin (4)
 | "Planning to Calibrate"
@@ -42,7 +42,7 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 | Human Aware Robot Motion Planning
 | Explore the application of Human Aware Robot Motion Planning in a social scenario (Contact: vagrawal39@gatech.edu)
 -> Build human aware robot motion planning algorithms taking into account stationary (seated, standing) or moving (straight path, turns, steps etc.) human counterparts in a social surrounding that allow robot to dynamically adjust its path based on existing obstacles and human movements. We plan to use ROS and DART for our simulations.
-| Tentative
+| Approved
 |
 |}
 
