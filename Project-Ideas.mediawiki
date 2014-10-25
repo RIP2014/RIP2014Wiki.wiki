@@ -4,7 +4,7 @@
 
 {| class="wikitable"
 |-
-! style="width:10%;"| Member Names
+! style="width:10%;"| Member
 ! style="width:25%;"| Project Idea
 ! style="width:60%;"| Description/Abstract
 ! style="width:5%;"| Reviewers
