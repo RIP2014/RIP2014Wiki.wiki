@@ -21,7 +21,7 @@ Laura Strickland,
 Zhefan Ye, (Shelly Bagchi - Audit) (4)
 |"Collision-Aware Assembly Planning"
 | Given a partially-ordered set of building instructions, we would like to generate a collision-free assembly sequence to construct a user design out of commercially available modular construction elements (LEGOs). Our input will be a typical set of LEGO building instructions, with high-level subassembly goals and bills of materials specified. We will convert this into a collision-free assembly sequence that passes through the instruction "waypoint" states. The assembly sequence must be collision-free in the sense that the robot end-effector and the current construction element must not collide with construction elements that have already been placed. This introduces dependencies in the order of component insertion and places constraints on the possible grasps allowed. The project will be implemented in simulation and possibly the real world using a fixed, single-arm manipulator. Possible tools include [[LDraw|http://www.ldraw.org/]], [[FCL|https://github.com/flexible-collision-library/fcl]], and [[OMPL|http://ompl.kavrakilab.org/]].
-|
+|Pujun Bhatnagar
 |-
 | Varun Murali, Siddharth Choudhary, Ruffin White, Yosef Razin (4)
 | "Planning to Calibrate"
