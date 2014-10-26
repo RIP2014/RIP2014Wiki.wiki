@@ -1,6 +1,6 @@
-1) If you have an idea? Add it! <br />
-2) Want to joint a group? Contact them! <br />
-3) Group leader updates the names on the project <br />
+#1) If you have an idea? Add it! <br />
+#2) Want to joint a group? Contact them! <br />
+#3) Group leader updates the names on the project <br />
 
 {| class="wikitable"
 |-
