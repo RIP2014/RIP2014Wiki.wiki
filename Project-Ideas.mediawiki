@@ -44,7 +44,7 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 | Human Aware Robot Motion Planning
 | Explore the application of Human Aware Robot Motion Planning in a social scenario (Contact: vagrawal39@gatech.edu)
 -> Build human aware robot motion planning algorithms taking into account stationary (seated, standing) or moving (straight path, turns, steps etc.) human counterparts in a social surrounding that allow robot to dynamically adjust its path based on existing obstacles and human movements. We plan to use GRIP for our simulations.
-|
+| Trevor May
 |
 |}
 
