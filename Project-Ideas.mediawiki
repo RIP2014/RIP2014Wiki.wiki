@@ -15,8 +15,7 @@
 | Mark McCurry (1)
 |"Hierarchical Graph Segmentation For Fast Pathfinding in Mutable Grid Based Graphs"
 | [[dwarf]]
-|Richard Stauffer 
-|Inder Dhir (2)
+|Richard Stauffer, Inder Dhir (2)
 |-
 | Tesca Fitzgerald,
 Andrew Price,
