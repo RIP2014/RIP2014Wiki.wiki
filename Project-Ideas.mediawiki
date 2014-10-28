@@ -13,8 +13,8 @@
 |- style="vertical-align:top;"
 |-
 | Sungmoon Joo
-| "Project Proposal"
-| 
+| "Project Proposal Outline"
+| {{PDFlink|[https://github.com/RIP2014/Material/tree/master/project_proposal/proposal_outline.pdf Link]}}
 | CS4649/7649 
 |-
 | Mark McCurry (1)
