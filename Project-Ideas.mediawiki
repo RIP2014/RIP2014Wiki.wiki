@@ -33,7 +33,7 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 | Nehchal Jindal (1)
 |Planning for simultaneous arrival of multiple UAVs
 |Quite often, UAVs in multiple agent missions need to arrive at respective targets simultaneously. Given the initial start and target positions of multiple UAVs in terrain with threats, aim is to plan the trajectories of UAVs such that they reach the goal simultaneously with minimum threat, under constraints such as flyable paths, velocity limits, etc. (Contact: nehchal@gatech.edu)
-|Abhishek Tondehal Zachary Suffern(2)
+|Abhishek Tondehal, Zachary Suffern(2)
 |-
 | Henry Hu, Asif Rana, Claire Bergman, Usama Bin Sikandar (4)
 |Planning in close proximity with humans and other dynamic obstacles
@@ -45,7 +45,6 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 | Explore the application of Human Aware Robot Motion Planning in a social scenario (Contact: vagrawal39@gatech.edu)
 -> Build human aware robot motion planning algorithms taking into account stationary (seated, standing) or moving (straight path, turns, steps etc.) human counterparts in a social surrounding that allow robot to dynamically adjust its path based on existing obstacles and human movements. We plan to use GRIP for our simulations.
 | Trevor May (1)
-|
 |}
 
 
