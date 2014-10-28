@@ -15,8 +15,7 @@
 | Sungmoon Joo
 | "Project Proposal Outline"
 | [[proposal outline|https://joosm.github.io/RIP2014/material/proposal_format/ProjectPropotalFormat.pdf]]
-<!-- |[[https://joosm.github.io/RIP2014/lectureslide/1-Intro_slides.pdf]] -->
-<!-- |[[proposal outline|https://github.com/RIP2014/Material/tree/master/project_proposal/proposal_outline.pdf]] -->| CS4649/7649 
+| CS4649/7649 students
 |-
 | Mark McCurry (1)
 |"Hierarchical Graph Segmentation For Fast Pathfinding in Mutable Grid Based Graphs"
