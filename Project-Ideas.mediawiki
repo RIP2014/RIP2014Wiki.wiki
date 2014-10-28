@@ -12,6 +12,11 @@
 ! style="width:5%;"| Reviewers
 |- style="vertical-align:top;"
 |-
+| Sungmoon Joo
+| "Project Proposal"
+| 
+| CS4649/7649 
+|-
 | Mark McCurry (1)
 |"Hierarchical Graph Segmentation For Fast Pathfinding in Mutable Grid Based Graphs"
 | [[dwarf]]
