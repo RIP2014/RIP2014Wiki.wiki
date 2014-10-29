@@ -14,7 +14,7 @@
 |-
 | Sungmoon Joo
 | "Project Proposal Outline"
-| [[proposal outline|https://joosm.github.io/RIP2014/material/proposal_format/ProjectPropotalFormat.pdf]]
+| [[proposal outline|https://joosm.github.io/RIP2014/material/proposal_format/proposal_outline.pdf]]
 | CS4649/7649 students
 |-
 | Mark McCurry (1)
