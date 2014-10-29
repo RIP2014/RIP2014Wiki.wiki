@@ -51,7 +51,3 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 -> Build human aware robot motion planning algorithms taking into account stationary (seated, standing) or moving (straight path, turns, steps etc.) human counterparts in a social surrounding that allow robot to dynamically adjust its path based on existing obstacles and human movements. We plan to use GRIP for our simulations.
 | Trevor May, Sagar Laud (2)
 |}
-
-
-
-}
