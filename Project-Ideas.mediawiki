@@ -33,7 +33,7 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 | Varun Murali, Siddharth Choudhary, Ruffin White, Yosef Razin (4)
 | "Planning to Calibrate"
 | Existing SLAM systems [[OmniMapper|https://github.com/CognitiveRobotics/omnimapper]] require an extensive pre-calibration process. Pre-calibration normally involves manual calibration or using a stationary robot. Related work exists in using manipulators in set patterns while looking at defined objects to estimate the biases. We propose to use a  moving robot to look at a calibration pattern. This robot can estimate the uncertainties of its calibration given an initial estimate and the robot can move in a manner that minimizes the uncertainty of the extrinsic calibration.  This can be performed using an entropy estimation step for the robot. An example of such a motion would be a movement that allows the robot to see the entire calibration grid.
-|  Max Froedge(1)
+|  
 |-
 | Nehchal Jindal (1)
 |Planning for simultaneous arrival of multiple UAVs
