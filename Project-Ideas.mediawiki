@@ -31,7 +31,8 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 |Pujun Bhatnagar, Jose Hernandez, Bharadwaj Tanikella (3)
 |-
 | Varun Murali, Siddharth Choudhary, Ruffin White, Yosef Razin (4)
-| "Planning to Calibrate"
+| "Planning to Calibrate" 
+[[proposal|https://https://joosm.github.io/RIP2014/material/proposals/Varun_Sid_Ruffin_Yosef_Proposal.pdf]]
 | Existing SLAM systems [[OmniMapper|https://github.com/CognitiveRobotics/omnimapper]] require an extensive pre-calibration process. Pre-calibration normally involves manual calibration or using a stationary robot. Related work exists in using manipulators in set patterns while looking at defined objects to estimate the biases. We propose to use a  moving robot to look at a calibration pattern. This robot can estimate the uncertainties of its calibration given an initial estimate and the robot can move in a manner that minimizes the uncertainty of the extrinsic calibration.  This can be performed using an entropy estimation step for the robot. An example of such a motion would be a movement that allows the robot to see the entire calibration grid.
 |  Max Froedge (1)
 |-
@@ -46,7 +47,7 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 |Eric Summins, Valerie Reiss, Kenneth Marino (3)
 |-
 | Vivek Agrawal, Ryan Kerwin (2)
-| Human Aware Robot Motion Planning [[proposal|https://github.com/RIP2014/Material/blob/master/project_proposal/Varun_Sid_Ruffin_Yosef_Proposal.pdf]]
+| Human Aware Robot Motion Planning [[proposal|https://https://joosm.github.io/RIP2014/material/proposals/Agrawal_Kerwin_Proposal.pdf]]
 | Explore the application of Human Aware Robot Motion Planning in a social scenario (Contact: vagrawal39@gatech.edu)
 -> Build human aware robot motion planning algorithms taking into account stationary (seated, standing) or moving (straight path, turns, steps etc.) human counterparts in a social surrounding that allow robot to dynamically adjust its path based on existing obstacles and human movements. We plan to use GRIP for our simulations.
 | Trevor May, Sagar Laud (2)
