@@ -19,6 +19,7 @@
 |-
 | Mark McCurry (1)
 |"Hierarchical Graph Segmentation For Fast Pathfinding in Mutable Grid Based Graphs"
+[[Proposal|https://joosm.github.io/RIP2014/material/proposal/Mark_Proposal.pdf]]
 | [[dwarf]]
 |Richard Stauffer, Inder Dhir, James Liu (3)
 |-
