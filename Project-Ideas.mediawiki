@@ -14,7 +14,7 @@
 |-
 | Sungmoon Joo
 | "Project Proposal Outline"
-| [[proposal outline|https://joosm.github.io/RIP2014/material/proposal_format/proposal_outline.pdf]] use the proposal outline to write & review proposals
+| Use the [[proposal outline|https://joosm.github.io/RIP2014/material/proposal_format/proposal_outline.pdf]] when you write or review proposals
 | CS4649/7649 students
 |-
 | Mark McCurry (1)
