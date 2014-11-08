@@ -9,7 +9,7 @@
 ! style="width:10%;"| Member
 ! style="width:25%;"| Project Topic/Proposal
 ! style="width:60%;"| Description/Abstract
-! style="width:5%;"| Reviewers
+! style="width:5%;"| Proposal Reviews
 |- style="vertical-align:top;"
 |-
 | Sungmoon Joo
@@ -21,7 +21,9 @@
 |"Hierarchical Graph Segmentation For Fast Pathfinding in Mutable Grid Based Graphs"
 [[Proposal|https://joosm.github.io/RIP2014/material/proposal/Mark_Proposal.pdf]]
 | [[dwarf]]
-|Richard Stauffer, Inder Dhir (2)
+|[[proposal outline|https://joosm.github.io/RIP2014/material/proposal_review/Inder_Dhir.pdf]],
+[[proposal outline|https://joosm.github.io/RIP2014/material/proposal_format/James_Liu.pdf]],
+[[proposal outline|https://joosm.github.io/RIP2014/material/proposal_format/Richard_Stauffer.pdf]]
 |-
 | Tesca Fitzgerald,
 Andrew Price,
