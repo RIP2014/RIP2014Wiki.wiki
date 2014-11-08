@@ -21,9 +21,9 @@
 |"Hierarchical Graph Segmentation For Fast Pathfinding in Mutable Grid Based Graphs"
 [[Proposal|https://joosm.github.io/RIP2014/material/proposal/Mark_Proposal.pdf]]
 | [[dwarf]]
-|[[proposal outline|https://joosm.github.io/RIP2014/material/proposal_review/Inder_Dhir.pdf]],
-[[proposal outline|https://joosm.github.io/RIP2014/material/proposal_format/James_Liu.pdf]],
-[[proposal outline|https://joosm.github.io/RIP2014/material/proposal_format/Richard_Stauffer.pdf]]
+|[[proposal review1|https://joosm.github.io/RIP2014/material/proposal_review/project1/Inder_Dhir.pdf]],
+[[proposal review2|https://joosm.github.io/RIP2014/material/proposal_review/project1/James_Liu.pdf]],
+[[proposal review3|https://joosm.github.io/RIP2014/material/proposal_review/project1/Richard_Stauffer.pdf]]
 |-
 | Tesca Fitzgerald,
 Andrew Price,
@@ -32,25 +32,28 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 |"Collision-Aware Assembly Planning"
 [[Proposal|https://joosm.github.io/RIP2014/material/proposal/Tesca_Andrew_Laura_Zhefan_Proposal.pdf]]
 | Given a partially-ordered set of building instructions, we would like to generate a collision-free assembly sequence to construct a user design out of commercially available modular construction elements (LEGOs). Our input will be a typical set of LEGO building instructions, with high-level subassembly goals and bills of materials specified. We will convert this into a collision-free assembly sequence that passes through the instruction "waypoint" states. The assembly sequence must be collision-free in the sense that the robot end-effector and the current construction element must not collide with construction elements that have already been placed. This introduces dependencies in the order of component insertion and places constraints on the possible grasps allowed. The project will be implemented in simulation and possibly the real world using a fixed, single-arm manipulator. Possible tools include [[LDraw|http://www.ldraw.org/]], [[FCL|https://github.com/flexible-collision-library/fcl]], and [[OMPL|http://ompl.kavrakilab.org/]].
-|Pujun Bhatnagar, Jose Hernandez, Bharadwaj Tanikella (3)
+||[[proposal review1|https://joosm.github.io/RIP2014/material/proposal_review/project2/Bharadwaj_Tanikella.pdf]],
+[[proposal review2|https://joosm.github.io/RIP2014/material/proposal_review/project2/JoseHernandez.pdf]],
+[[proposal review3|https://joosm.github.io/RIP2014/material/proposal_review/project2/Pujun_Bhatnagar.pdf]]
 |-
 | Varun Murali, Siddharth Choudhary, Ruffin White, Yosef Razin (4)
 | "Planning to Calibrate" 
 [[Proposal|https://joosm.github.io/RIP2014/material/proposal/Varun_Sid_Ruffin_Yosef_Proposal.pdf]]
 | Existing SLAM systems [[OmniMapper|https://github.com/CognitiveRobotics/omnimapper]] require an extensive pre-calibration process. Pre-calibration normally involves manual calibration or using a stationary robot. Related work exists in using manipulators in set patterns while looking at defined objects to estimate the biases. We propose to use a  moving robot to look at a calibration pattern. This robot can estimate the uncertainties of its calibration given an initial estimate and the robot can move in a manner that minimizes the uncertainty of the extrinsic calibration.  This can be performed using an entropy estimation step for the robot. An example of such a motion would be a movement that allows the robot to see the entire calibration grid.
-|  Max Froedge, , James Liu (2)
+|  Max Froedge, James Liu (2)
 |-
 | Nehchal Jindal (1)
 |Planning for simultaneous arrival of multiple UAVs
 [[Proposal|https://joosm.github.io/RIP2014/material/proposal/Nehchal_Proposal.pdf]]
 |Quite often, UAVs in multiple agent missions need to arrive at respective targets simultaneously. Given the initial start and target positions of multiple UAVs in terrain with threats, aim is to plan the trajectories of UAVs such that they reach the goal simultaneously with minimum threat, under constraints such as flyable paths, velocity limits, etc. (Contact: nehchal@gatech.edu)
-|Abhishek Tondehal, Zachary Suffern, Ajmal Kunnummal (3)
+|[[proposal review1|https://joosm.github.io/RIP2014/material/proposal_review/project4/AbhishekTondehal.pdf]],
+[[proposal review2|https://joosm.github.io/RIP2014/material/proposal_review/project4/Zachary_Suffern.pdf]]
 |-
 | Henry Hu, Asif Rana, Claire Bergman, Usama Bin Sikandar (4)
 |Planning in close proximity with humans and other dynamic obstacles
 [[Proposal|https://joosm.github.io/RIP2014/material/proposal/Sen_Claire_Usama_Asif_Proposal.pdf]]
 |We have a robotic arm on rail project for BMW Plant, where the robot would work in conjunction with the human to accomplish assembly tasks. Currently, if the human is in the robot's planned trajectory, or close enough, the robot would stop and wait for human to "get out of the way". We would like to improve the planning, so that the robot does not need to stop, which in turn, would decrease the assembly time at the station.
-|Eric Summins, Valerie Reiss, Kenneth Marino (3)
+|
 |-
 | Vivek Agrawal, Ryan Kerwin (2)
 | Human Aware Robot Motion Planning [[Proposal|https://joosm.github.io/RIP2014/material/proposal/Agrawal_Kerwin_Proposal.pdf]]
