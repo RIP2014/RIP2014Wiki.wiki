@@ -98,13 +98,34 @@ inderdhir@gatech.edu
 |}
 
 == Groups for HW#2 ==
-{| class="wikitable"
+{| class="wikitable" 
 |-
-! style="width:30.0%;"| Group Name
-! style="width:70.0%;"| Group Member
-|- style="vertical-align:top;"
-|Team #1
-|John Doe, Jane Doe
+! style="width:40.0%;"| Group Name
+! style="width:60.0%;"| Group Member (max 5 students)
+|- style="vertical-align:top;" 
+|Team#1(4)
+|Vivek Agrawal, Henry Hu, Ryan Kerwin, Nehchal Jindal
+|-
+|Team#2(5)
+|Kenny Marino, Claire Bergman, Pujun Bhatnagar, Bharadwaj Tanikella, Jose Hernandez
+|-
+|Team#3(4)
+|Varun Murali, Sidhartha Choudhary, Ruffin White, Yosef Razin
+|-
+|Team#4(5)
+|Richard Stauffer, James Liu, Inder Dhir, Ajmal Kunnummal, Sagar Laud
+|-
+|Team#5(5)
+|Trevor May, Valerie Reiss, Zachary Suffern, Abhishek Tondehal, Eric Summins
+|-
+|Team#6(4)
+|Tesca Fitzgerald, Andrew Price, Laura Strickland, Zhefan Ye
+|-
+|Team#7(3)
+|Usama Bin Sikandar, Asif Rana, Max Froedge
+|-
+|Team#8(1)
+|Mark McCurry
 |}
 
 == Groups for Final Project ==
