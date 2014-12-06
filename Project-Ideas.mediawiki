@@ -20,6 +20,7 @@
 | Mark McCurry (1)
 |"Hierarchical Graph Segmentation For Fast Pathfinding in Mutable Grid Based Graphs"
 [[Proposal|https://joosm.github.io/RIP2014/material/proposal/Mark_Proposal.pdf]]
+[[FinalReport|https://joosm.github.io/RIP2014/material/final/Mark_final.pdf]]
 | [[dwarf]]
 |[[review1|https://joosm.github.io/RIP2014/material/proposal_review/project1/Inder_Dhir.pdf]],
 [[review2|https://joosm.github.io/RIP2014/material/proposal_review/project1/James_Liu.pdf]],
@@ -31,6 +32,7 @@ Laura Strickland,
 Zhefan Ye, (Shelly Bagchi - Audit) (4)
 |"Collision-Aware Assembly Planning"
 [[Proposal|https://joosm.github.io/RIP2014/material/proposal/Tesca_Andrew_Laura_Zhefan_Proposal.pdf]]
+[[FinalReport|https://joosm.github.io/RIP2014/material/final/Tesca_etall_final.pdf]]
 | Given a partially-ordered set of building instructions, we would like to generate a collision-free assembly sequence to construct a user design out of commercially available modular construction elements (LEGOs). Our input will be a typical set of LEGO building instructions, with high-level subassembly goals and bills of materials specified. We will convert this into a collision-free assembly sequence that passes through the instruction "waypoint" states. The assembly sequence must be collision-free in the sense that the robot end-effector and the current construction element must not collide with construction elements that have already been placed. This introduces dependencies in the order of component insertion and places constraints on the possible grasps allowed. The project will be implemented in simulation and possibly the real world using a fixed, single-arm manipulator. Possible tools include [[LDraw|http://www.ldraw.org/]], [[FCL|https://github.com/flexible-collision-library/fcl]], and [[OMPL|http://ompl.kavrakilab.org/]].
 |[[review1|https://joosm.github.io/RIP2014/material/proposal_review/project2/Bharadwaj_Tanikella.pdf]],
 [[review2|https://joosm.github.io/RIP2014/material/proposal_review/project2/JoseHernandez.pdf]],
@@ -39,6 +41,7 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 | Varun Murali, Siddharth Choudhary, Ruffin White, Yosef Razin (4)
 | "Planning to Calibrate" 
 [[Proposal|https://joosm.github.io/RIP2014/material/proposal/Varun_Sid_Ruffin_Yosef_Proposal.pdf]]
+[[FinalReport|https://joosm.github.io/RIP2014/material/final/Sid_etall_final.pdf]]
 | Existing SLAM systems [[OmniMapper|https://github.com/CognitiveRobotics/omnimapper]] require an extensive pre-calibration process. Pre-calibration normally involves manual calibration or using a stationary robot. Related work exists in using manipulators in set patterns while looking at defined objects to estimate the biases. We propose to use a  moving robot to look at a calibration pattern. This robot can estimate the uncertainties of its calibration given an initial estimate and the robot can move in a manner that minimizes the uncertainty of the extrinsic calibration.  This can be performed using an entropy estimation step for the robot. An example of such a motion would be a movement that allows the robot to see the entire calibration grid.
 |[[review1|https://joosm.github.io/RIP2014/material/proposal_review/project3/Max_Froedge.pdf]],
 [[review2|https://joosm.github.io/RIP2014/material/proposal_review/project3/James_Liu.pdf]],
@@ -61,6 +64,7 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 | Vivek Agrawal, Ryan Kerwin (2)
 | Human Aware Robot Motion Planning [[Proposal|https://joosm.github.io/RIP2014/material/proposal/Agrawal_Kerwin_Proposal.pdf]]
 [[Proposal update|https://joosm.github.io/RIP2014/material/proposal/Agrawal_Kerwin_Proposal_ScopeChange.pdf]]
+[[FinalReport|https://joosm.github.io/RIP2014/material/final/Agrawal_etall_final.pdf]]
 | Explore the application of Human Aware Robot Motion Planning in a social scenario (Contact: vagrawal39@gatech.edu)
 -> Build human aware robot motion planning algorithms taking into account stationary (seated, standing) or moving (straight path, turns, steps etc.) human counterparts in a social surrounding that allow robot to dynamically adjust its path based on existing obstacles and human movements. We plan to use GRIP for our simulations.
 | [[review1|https://joosm.github.io/RIP2014/material/proposal_review/project6/Laud_Sagar.pdf]],
