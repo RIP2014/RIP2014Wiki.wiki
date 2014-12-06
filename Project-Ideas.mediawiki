@@ -49,6 +49,7 @@ Zhefan Ye, (Shelly Bagchi - Audit) (4)
 | Nehchal Jindal (1)
 |Planning for simultaneous arrival of multiple UAVs
 [[Proposal|https://joosm.github.io/RIP2014/material/proposal/Nehchal_Proposal.pdf]]
+[[FinalReport|https://joosm.github.io/RIP2014/material/final/Nehchal_final.pdf]]
 |Quite often, UAVs in multiple agent missions need to arrive at respective targets simultaneously. Given the initial start and target positions of multiple UAVs in terrain with threats, aim is to plan the trajectories of UAVs such that they reach the goal simultaneously with minimum threat, under constraints such as flyable paths, velocity limits, etc. (Contact: nehchal@gatech.edu)
 |[[review1|https://joosm.github.io/RIP2014/material/proposal_review/project4/AbhishekTondehal .pdf]],
 [[review2|https://joosm.github.io/RIP2014/material/proposal_review/project4/Zachary_Suffern.pdf]]
