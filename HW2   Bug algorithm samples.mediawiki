@@ -1,5 +1,11 @@
 HW2: Problem1 - Bug1, Domain1
+[[sample video|https://vimeo.com/113816730]]
 
+HW2: Problem1 - Bug1, Domain2
+[[sample video|https://vimeo.com/113816791]]
 
-HW2: Problem1 - Bug1, Domain1
-[[video|https://vimeo.com/113816730]]
+HW2: Problem1 - Bug2, Domain1
+[[sample video|https://vimeo.com/113817184]]
+
+HW2: Problem1 - Bug2, Domain2
+[[sample video|https://vimeo.com/113816823]]
